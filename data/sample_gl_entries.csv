@@ -1,0 +1,11 @@
+entry_id,date,company,account,description,amount
+1,2025-01-05,ACME,1110,Receita serviço,10000
+2,2025-01-06,ACME,2110,Custo fornecedor,-3000
+3,2025-01-10,ACME,1110,Receita serviço,12000
+4,2025-02-02,ACME,1110,Receita serviço,50000
+5,2025-02-02,ACME,1110,Receita serviço,50000
+6,2025-02-05,BETA,1110,Receita serviço,8000
+7,2025-02-20,BETA,2110,Custo fornecedor,-2000
+8,2025-03-01,ACME,1110,Receita serviço,9000
+9,,ACME,1110,Data faltando,7000
+10,2025-03-15,ACME,,Conta faltando,4000
