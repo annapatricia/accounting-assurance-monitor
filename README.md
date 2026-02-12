@@ -18,11 +18,4 @@ Simula um fluxo comum em ambientes de dados: ingestão de lançamentos (GL entri
 - `outputs/kpis_monthly.csv` — indicadores mensais
 - `outputs/anomalies.csv` — picos/quedas fora do padrão
 
-> Observação: a pasta `outputs/` é ignorada no Git (resultados não versionados).
 
-## Como rodar localmente (Windows / PowerShell)
-```bash
-python -m venv .venv
-.venv\Scripts\activate
-pip install -r requirements.txt
-python src/run_pipeline.py
